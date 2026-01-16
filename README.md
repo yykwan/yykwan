@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there! 👋 I'm Yany
 
-<!--
-**yykwan/yykwan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mathematics & Economics** @ HKUST • Passionate about quantitative finance and computational problem-solving
 
-Here are some ideas to get you started:
+## 🚀 What I'm Into
+- **HFT Trading** – Building low-latency systems and market-making strategies
+- **AI/ML Research** – Developing predictive models for financial applications
+- **Computational Bioengineering** – Applying data science to biological systems
+- **Actuarial Mathematics** – Modeling risk and uncertainty in financial systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently Exploring
+`Machine Learning` `Actuarial Mathematics` `Mathematical Analysis` `Probability` `Economics`
+
+## 💻 For Fun
+When I'm not buried in math problems, I enjoy coding and game development – where creativity meets technical execution.
+
+## 🌟 Looking For
+Opportunities where I can combine analytical rigor with innovative thinking in quantitative fields.
+
+---
+🌐 **Personal Website** [yykwan.github.io](https://yykwan.github.io/about.html)  
+💼 **LinkedIn:** [Linkedin](https://www.linkedin.com/in/yany-kwan-92737424a/)  
+📧 **Email:** yykwan@connnect.ust.hk

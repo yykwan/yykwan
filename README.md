@@ -14,9 +14,6 @@
 ## 💻 For Fun
 When I'm not buried in math problems, I enjoy coding and game development – where creativity meets technical execution.
 
-## 🌟 Looking For
-Opportunities where I can combine analytical rigor with innovative thinking in quantitative fields.
-
 ---
 🌐 **Personal Website** [yykwan.github.io](https://yykwan.github.io/about.html)  
 💼 **LinkedIn:** [Linkedin](https://www.linkedin.com/in/yany-kwan-92737424a/)  

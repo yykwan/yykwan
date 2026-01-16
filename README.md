@@ -9,7 +9,7 @@
 - **Actuarial Mathematics** – Modeling risk and uncertainty in financial systems
 
 ## 📚 Currently Exploring
-`Machine Learning` `Actuarial Mathematics` `Mathematical Analysis` `Probability` `Economics`
+`Machine Learning` `Algorithmic Trading` `Financial Engineering` `Actuarial Studies` `Computational Biology`
 
 ## 💻 For Fun
 When I'm not buried in math problems, I enjoy coding and game development – where creativity meets technical execution.

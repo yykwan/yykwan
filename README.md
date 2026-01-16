@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Yany
+# Hi there! 👋🏻 I'm Yany
 
 **Mathematics & Economics** @ HKUST • Passionate about quantitative finance and computational problem-solving
 
